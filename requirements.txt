@@ -1,0 +1,9 @@
+# Core
+python-dateutil
+streamlit>=1.20
+
+# Backends (optional; install what you need)
+llama-cpp-python>=0.1.70     # interface to llama.cpp (optional; requires building)
+transformers>=4.30.0         # HF transformers
+torch>=2.0.0                 # choose CPU or GPU build appropriate to your machine
+datasets>=2.0.0
